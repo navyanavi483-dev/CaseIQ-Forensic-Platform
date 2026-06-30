@@ -9,7 +9,7 @@ If you just opened VS Code / Antigravity and want to launch your CaseIQ platform
 1. **Navigate to the main project folder:**
    Make sure you are not stuck inside the `templates` folder! Run this to go to the main caseiq directory:
    ```bash
-   cd C:\Users\navya\OneDrive\Attachments\Desktop\caseiq1\caseiq
+   cd C:\Users\Navya\Downloads\caseiq (4)
    ```
 
 2. **Start the Flask Server:**
